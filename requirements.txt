@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+pydantic
+requests
+openai
+opencv-python
+pytesseract
+Pillow
